@@ -1,0 +1,401 @@
+staff_ID,Name,Role,contribution,Outlet_ID
+STAFF1,Ira Nair,Cashier,96.42,LOC1
+STAFF2,Sneha Gupta,Cashier,57.19,LOC1
+STAFF3,Simran Pillai,Chef,90.04,LOC1
+STAFF4,Ishaan Kapoor,Chef,83.4,LOC1
+STAFF5,Kunal Gupta,Chef,75.62,LOC1
+STAFF6,Simran Pillai,Waiter,79.64,LOC1
+STAFF7,Rakesh Ghosh,Waiter,53.73,LOC1
+STAFF8,Aisha Sharma,Cleaning Staff,46.59,LOC1
+STAFF9,Tara Verma,Cleaning Staff,77.37,LOC1
+STAFF10,Rohan Verma,Guard,79.02,LOC1
+STAFF11,Aarav Yadav,Cashier,88.8,LOC2
+STAFF12,Aarav Malhotra,Cashier,41.24,LOC2
+STAFF13,Rohan Joshi,Chef,52.96,LOC2
+STAFF14,Sneha Gupta,Chef,74.54,LOC2
+STAFF15,Arjun Chopra,Chef,98.51,LOC2
+STAFF16,Rohan Singh,Waiter,60.06,LOC2
+STAFF17,Priya Joshi,Waiter,92.01,LOC2
+STAFF18,Aditya Nair,Cleaning Staff,74.27,LOC2
+STAFF19,Meera Kulkarni,Cleaning Staff,58.18,LOC2
+STAFF20,Meera Malhotra,Guard,86.55,LOC2
+STAFF21,Meera Verma,Cashier,71.3,LOC3
+STAFF22,Saanvi Singh,Cashier,93.55,LOC3
+STAFF23,Priya Patel,Chef,42.08,LOC3
+STAFF24,Anaya Iyer,Chef,45.43,LOC3
+STAFF25,Meera Ghosh,Chef,73.29,LOC3
+STAFF26,Pooja Gupta,Waiter,53.91,LOC3
+STAFF27,Arjun Mehta,Waiter,77.72,LOC3
+STAFF28,Rahul Singh,Cleaning Staff,73.17,LOC3
+STAFF29,Aarav Reddy,Cleaning Staff,47.08,LOC3
+STAFF30,Saanvi Nair,Guard,89.95,LOC3
+STAFF31,Kabir Verma,Cashier,68.58,LOC4
+STAFF32,Anaya Yadav,Cashier,99.7,LOC4
+STAFF33,Navya Patel,Chef,43.78,LOC4
+STAFF34,Krishna Joshi,Chef,70.93,LOC4
+STAFF35,Pooja Bose,Chef,76.98,LOC4
+STAFF36,Riya Iyer,Waiter,95.77,LOC4
+STAFF37,Navya Kulkarni,Waiter,64.44,LOC4
+STAFF38,Kiara Bose,Cleaning Staff,60.65,LOC4
+STAFF39,Pooja Kulkarni,Cleaning Staff,62.79,LOC4
+STAFF40,Reyansh Verma,Guard,99.56,LOC4
+STAFF41,Tara Joshi,Cashier,78.35,LOC5
+STAFF42,Neha Desai,Cashier,53.57,LOC5
+STAFF43,Aisha Verma,Chef,69.55,LOC5
+STAFF44,Simran Ghosh,Chef,51.17,LOC5
+STAFF45,Krishna Ghosh,Chef,91.3,LOC5
+STAFF46,Arjun Nair,Waiter,92.28,LOC5
+STAFF47,Ishaan Bose,Waiter,76.98,LOC5
+STAFF48,Kunal Bose,Cleaning Staff,92.84,LOC5
+STAFF49,Neha Nair,Cleaning Staff,63.67,LOC5
+STAFF50,Diya Iyer,Guard,71.38,LOC5
+STAFF51,Rakesh Joshi,Cashier,85.42,LOC6
+STAFF52,Rahul Singh,Cashier,72.17,LOC6
+STAFF53,Kunal Sharma,Chef,61.59,LOC6
+STAFF54,Sneha Iyer,Chef,82.7,LOC6
+STAFF55,Rohan Singh,Chef,65.34,LOC6
+STAFF56,Priya Iyer,Waiter,85.65,LOC6
+STAFF57,Meera Gupta,Waiter,55.67,LOC6
+STAFF58,Ira Sharma,Cleaning Staff,80.81,LOC6
+STAFF59,Neha Kulkarni,Cleaning Staff,85.91,LOC6
+STAFF60,Priya Iyer,Guard,51.8,LOC6
+STAFF61,Rahul Sharma,Cashier,58.73,LOC7
+STAFF62,Rohan Malhotra,Cashier,61.37,LOC7
+STAFF63,Sneha Kapoor,Chef,77.67,LOC7
+STAFF64,Reyansh Nair,Chef,93.97,LOC7
+STAFF65,Ira Singh,Chef,91.58,LOC7
+STAFF66,Ira Gupta,Waiter,41.89,LOC7
+STAFF67,Tara Reddy,Waiter,66.61,LOC7
+STAFF68,Priya Desai,Cleaning Staff,86.28,LOC7
+STAFF69,Ira Kulkarni,Cleaning Staff,69.7,LOC7
+STAFF70,Aman Iyer,Guard,81.2,LOC7
+STAFF71,Rohan Nair,Cashier,71.54,LOC8
+STAFF72,Vihaan Desai,Cashier,52.98,LOC8
+STAFF73,Aman Pillai,Chef,41.89,LOC8
+STAFF74,Pooja Kulkarni,Chef,50.3,LOC8
+STAFF75,Riya Yadav,Chef,96.84,LOC8
+STAFF76,Priya Bose,Waiter,62.91,LOC8
+STAFF77,Riya Bose,Waiter,83.56,LOC8
+STAFF78,Riya Joshi,Cleaning Staff,77.82,LOC8
+STAFF79,Diya Iyer,Cleaning Staff,54.78,LOC8
+STAFF80,Kabir Sharma,Guard,80.44,LOC8
+STAFF81,Anaya Verma,Cashier,79.96,LOC9
+STAFF82,Aditya Chopra,Cashier,87.66,LOC9
+STAFF83,Aisha Malhotra,Chef,89.89,LOC9
+STAFF84,Nikhil Ghosh,Chef,68.95,LOC9
+STAFF85,Reyansh Mehta,Chef,73.25,LOC9
+STAFF86,Rakesh Yadav,Waiter,58.08,LOC9
+STAFF87,Ira Patel,Waiter,59.77,LOC9
+STAFF88,Ira Chopra,Cleaning Staff,95.94,LOC9
+STAFF89,Rohan Kulkarni,Cleaning Staff,46.88,LOC9
+STAFF90,Arjun Patel,Guard,84.36,LOC9
+STAFF91,Aisha Yadav,Cashier,40.03,LOC10
+STAFF92,Reyansh Nair,Cashier,75.43,LOC10
+STAFF93,Priya Joshi,Chef,98.98,LOC10
+STAFF94,Neha Bose,Chef,92.91,LOC10
+STAFF95,Kunal Yadav,Chef,92.35,LOC10
+STAFF96,Vihaan Reddy,Waiter,69.62,LOC10
+STAFF97,Aisha Chopra,Waiter,48.5,LOC10
+STAFF98,Aman Malhotra,Cleaning Staff,70.48,LOC10
+STAFF99,Diya Yadav,Cleaning Staff,61.72,LOC10
+STAFF100,Tara Gupta,Guard,49.88,LOC10
+STAFF101,Sneha Malhotra,Cashier,81.33,LOC11
+STAFF102,Rohan Singh,Cashier,70.98,LOC11
+STAFF103,Reyansh Sharma,Chef,50.99,LOC11
+STAFF104,Diya Yadav,Chef,43.73,LOC11
+STAFF105,Saanvi Yadav,Chef,58.52,LOC11
+STAFF106,Kabir Iyer,Waiter,76.84,LOC11
+STAFF107,Kiara Malhotra,Waiter,68.04,LOC11
+STAFF108,Vihaan Gupta,Cleaning Staff,69.26,LOC11
+STAFF109,Rahul Kapoor,Cleaning Staff,57.17,LOC11
+STAFF110,Kunal Sharma,Guard,98.45,LOC11
+STAFF111,Priya Verma,Cashier,64.5,LOC12
+STAFF112,Meera Iyer,Cashier,63.73,LOC12
+STAFF113,Sneha Mehta,Chef,49.72,LOC12
+STAFF114,Navya Gupta,Chef,44.03,LOC12
+STAFF115,Reyansh Patel,Chef,80.36,LOC12
+STAFF116,Rohan Mehta,Waiter,62.7,LOC12
+STAFF117,Arjun Joshi,Waiter,61.35,LOC12
+STAFF118,Diya Yadav,Cleaning Staff,56.3,LOC12
+STAFF119,Pooja Bose,Cleaning Staff,73.8,LOC12
+STAFF120,Meera Pillai,Guard,49.43,LOC12
+STAFF121,Vihaan Bose,Cashier,58.71,LOC13
+STAFF122,Reyansh Mehta,Cashier,84.29,LOC13
+STAFF123,Diya Kulkarni,Chef,91.2,LOC13
+STAFF124,Pooja Bose,Chef,44.21,LOC13
+STAFF125,Arjun Verma,Chef,60.98,LOC13
+STAFF126,Anaya Desai,Waiter,52.03,LOC13
+STAFF127,Aditya Yadav,Waiter,43.87,LOC13
+STAFF128,Aarav Malhotra,Cleaning Staff,78.3,LOC13
+STAFF129,Aarav Verma,Cleaning Staff,95.91,LOC13
+STAFF130,Kunal Nair,Guard,71.94,LOC13
+STAFF131,Kiara Bose,Cashier,41.15,LOC14
+STAFF132,Reyansh Kapoor,Cashier,86.56,LOC14
+STAFF133,Priya Desai,Chef,86.76,LOC14
+STAFF134,Rohan Pillai,Chef,91.5,LOC14
+STAFF135,Kabir Nair,Chef,56.94,LOC14
+STAFF136,Reyansh Iyer,Waiter,59.3,LOC14
+STAFF137,Aarav Sharma,Waiter,56.22,LOC14
+STAFF138,Aman Verma,Cleaning Staff,63.59,LOC14
+STAFF139,Rohan Singh,Cleaning Staff,71.4,LOC14
+STAFF140,Sneha Verma,Guard,90.42,LOC14
+STAFF141,Arjun Yadav,Cashier,59.41,LOC15
+STAFF142,Pooja Malhotra,Cashier,73.42,LOC15
+STAFF143,Ira Yadav,Chef,40.85,LOC15
+STAFF144,Meera Khan,Chef,78.5,LOC15
+STAFF145,Diya Malhotra,Chef,85.71,LOC15
+STAFF146,Rakesh Chopra,Waiter,75.19,LOC15
+STAFF147,Kabir Reddy,Waiter,59.05,LOC15
+STAFF148,Riya Kulkarni,Cleaning Staff,74.03,LOC15
+STAFF149,Simran Nair,Cleaning Staff,75.73,LOC15
+STAFF150,Aditya Singh,Guard,64.46,LOC15
+STAFF151,Aditya Bose,Cashier,66.98,LOC16
+STAFF152,Navya Desai,Cashier,82.86,LOC16
+STAFF153,Kabir Chopra,Chef,46.56,LOC16
+STAFF154,Vivaan Patel,Chef,77.21,LOC16
+STAFF155,Aman Iyer,Chef,83.28,LOC16
+STAFF156,Aditya Ghosh,Waiter,94.64,LOC16
+STAFF157,Aman Singh,Waiter,93.54,LOC16
+STAFF158,Diya Malhotra,Cleaning Staff,73.81,LOC16
+STAFF159,Simran Verma,Cleaning Staff,95.06,LOC16
+STAFF160,Tara Bose,Guard,60.47,LOC16
+STAFF161,Reyansh Desai,Cashier,61.46,LOC17
+STAFF162,Simran Singh,Cashier,45.76,LOC17
+STAFF163,Reyansh Nair,Chef,89.49,LOC17
+STAFF164,Aditya Reddy,Chef,73.41,LOC17
+STAFF165,Aisha Joshi,Chef,54.88,LOC17
+STAFF166,Tara Singh,Waiter,64.9,LOC17
+STAFF167,Kunal Khan,Waiter,63.57,LOC17
+STAFF168,Simran Ghosh,Cleaning Staff,85.17,LOC17
+STAFF169,Krishna Reddy,Cleaning Staff,65.69,LOC17
+STAFF170,Rohan Singh,Guard,84.55,LOC17
+STAFF171,Riya Gupta,Cashier,71.52,LOC18
+STAFF172,Rohan Joshi,Cashier,45.49,LOC18
+STAFF173,Rahul Iyer,Chef,79.24,LOC18
+STAFF174,Navya Desai,Chef,58.22,LOC18
+STAFF175,Rahul Nair,Chef,97.73,LOC18
+STAFF176,Tara Bose,Waiter,90.53,LOC18
+STAFF177,Aman Pillai,Waiter,67.07,LOC18
+STAFF178,Neha Sharma,Cleaning Staff,65.58,LOC18
+STAFF179,Aisha Gupta,Cleaning Staff,45.24,LOC18
+STAFF180,Aisha Yadav,Guard,66.4,LOC18
+STAFF181,Sneha Iyer,Cashier,93.9,LOC19
+STAFF182,Ishaan Chopra,Cashier,92.15,LOC19
+STAFF183,Tara Chopra,Chef,48.3,LOC19
+STAFF184,Ira Reddy,Chef,51.69,LOC19
+STAFF185,Kiara Khan,Chef,73.72,LOC19
+STAFF186,Kabir Chopra,Waiter,77.01,LOC19
+STAFF187,Anaya Iyer,Waiter,65.03,LOC19
+STAFF188,Neha Iyer,Cleaning Staff,89.87,LOC19
+STAFF189,Rohan Reddy,Cleaning Staff,65.92,LOC19
+STAFF190,Vihaan Ghosh,Guard,69.72,LOC19
+STAFF191,Diya Malhotra,Cashier,86.79,LOC20
+STAFF192,Nikhil Sharma,Cashier,42.67,LOC20
+STAFF193,Rahul Pillai,Chef,66.94,LOC20
+STAFF194,Diya Bose,Chef,46.76,LOC20
+STAFF195,Arjun Pillai,Chef,96.38,LOC20
+STAFF196,Kabir Malhotra,Waiter,61.27,LOC20
+STAFF197,Saanvi Sharma,Waiter,48.8,LOC20
+STAFF198,Reyansh Iyer,Cleaning Staff,95.51,LOC20
+STAFF199,Ira Reddy,Cleaning Staff,73.04,LOC20
+STAFF200,Aman Reddy,Guard,96.88,LOC20
+STAFF201,Aisha Kapoor,Cashier,78.31,LOC21
+STAFF202,Navya Mehta,Cashier,77.3,LOC21
+STAFF203,Reyansh Chopra,Chef,70.69,LOC21
+STAFF204,Priya Reddy,Chef,90.36,LOC21
+STAFF205,Vihaan Reddy,Chef,85.41,LOC21
+STAFF206,Simran Verma,Waiter,98.34,LOC21
+STAFF207,Anaya Pillai,Waiter,49.03,LOC21
+STAFF208,Rakesh Patel,Cleaning Staff,80.21,LOC21
+STAFF209,Riya Malhotra,Cleaning Staff,69.19,LOC21
+STAFF210,Rakesh Bose,Guard,83.33,LOC21
+STAFF211,Kunal Joshi,Cashier,95.78,LOC22
+STAFF212,Rohan Chopra,Cashier,59.98,LOC22
+STAFF213,Vihaan Chopra,Chef,49.19,LOC22
+STAFF214,Tara Patel,Chef,53.43,LOC22
+STAFF215,Sneha Kulkarni,Chef,40.76,LOC22
+STAFF216,Kiara Gupta,Waiter,59.75,LOC22
+STAFF217,Meera Patel,Waiter,94.4,LOC22
+STAFF218,Rohan Reddy,Cleaning Staff,41.03,LOC22
+STAFF219,Rahul Khan,Cleaning Staff,44.25,LOC22
+STAFF220,Kiara Nair,Guard,90.24,LOC22
+STAFF221,Diya Kulkarni,Cashier,76.08,LOC23
+STAFF222,Aditya Yadav,Cashier,57.21,LOC23
+STAFF223,Tara Patel,Chef,98.86,LOC23
+STAFF224,Pooja Yadav,Chef,72.28,LOC23
+STAFF225,Navya Yadav,Chef,87.33,LOC23
+STAFF226,Kiara Kapoor,Waiter,53.93,LOC23
+STAFF227,Tara Nair,Waiter,67.79,LOC23
+STAFF228,Rakesh Patel,Cleaning Staff,75.75,LOC23
+STAFF229,Aarav Reddy,Cleaning Staff,99.59,LOC23
+STAFF230,Aman Kapoor,Guard,44.23,LOC23
+STAFF231,Rohan Chopra,Cashier,88.54,LOC24
+STAFF232,Ira Mehta,Cashier,69.97,LOC24
+STAFF233,Rahul Iyer,Chef,96.68,LOC24
+STAFF234,Nikhil Chopra,Chef,83.07,LOC24
+STAFF235,Rahul Joshi,Chef,95.05,LOC24
+STAFF236,Simran Pillai,Waiter,75.95,LOC24
+STAFF237,Krishna Verma,Waiter,94.94,LOC24
+STAFF238,Reyansh Iyer,Cleaning Staff,93.95,LOC24
+STAFF239,Riya Yadav,Cleaning Staff,99.52,LOC24
+STAFF240,Arjun Kapoor,Guard,91.15,LOC24
+STAFF241,Nikhil Chopra,Cashier,71.9,LOC25
+STAFF242,Nikhil Gupta,Cashier,78.62,LOC25
+STAFF243,Priya Joshi,Chef,57.56,LOC25
+STAFF244,Ishaan Nair,Chef,79.96,LOC25
+STAFF245,Tara Sharma,Chef,69.67,LOC25
+STAFF246,Aman Pillai,Waiter,57.46,LOC25
+STAFF247,Aarav Iyer,Waiter,83.66,LOC25
+STAFF248,Sneha Bose,Cleaning Staff,53.25,LOC25
+STAFF249,Ira Gupta,Cleaning Staff,86.25,LOC25
+STAFF250,Vivaan Pillai,Guard,98.03,LOC25
+STAFF251,Aarav Kapoor,Cashier,93.36,LOC26
+STAFF252,Aisha Iyer,Cashier,63.27,LOC26
+STAFF253,Reyansh Khan,Chef,98.5,LOC26
+STAFF254,Ira Bose,Chef,88.96,LOC26
+STAFF255,Simran Kulkarni,Chef,82.49,LOC26
+STAFF256,Rahul Mehta,Waiter,86.12,LOC26
+STAFF257,Vihaan Reddy,Waiter,91.75,LOC26
+STAFF258,Rahul Ghosh,Cleaning Staff,63.99,LOC26
+STAFF259,Rakesh Pillai,Cleaning Staff,42.38,LOC26
+STAFF260,Sneha Desai,Guard,40.39,LOC26
+STAFF261,Ishaan Singh,Cashier,50.99,LOC27
+STAFF262,Rahul Desai,Cashier,68.4,LOC27
+STAFF263,Kabir Iyer,Chef,55.92,LOC27
+STAFF264,Neha Chopra,Chef,86.31,LOC27
+STAFF265,Ira Desai,Chef,99.52,LOC27
+STAFF266,Neha Singh,Waiter,87.51,LOC27
+STAFF267,Navya Kapoor,Waiter,53.57,LOC27
+STAFF268,Krishna Mehta,Cleaning Staff,40.07,LOC27
+STAFF269,Kiara Bose,Cleaning Staff,62.84,LOC27
+STAFF270,Anaya Ghosh,Guard,42.24,LOC27
+STAFF271,Anaya Joshi,Cashier,80.53,LOC28
+STAFF272,Tara Kapoor,Cashier,83.22,LOC28
+STAFF273,Pooja Reddy,Chef,85.06,LOC28
+STAFF274,Aarav Ghosh,Chef,79.0,LOC28
+STAFF275,Kiara Mehta,Chef,84.75,LOC28
+STAFF276,Reyansh Ghosh,Waiter,41.2,LOC28
+STAFF277,Vihaan Malhotra,Waiter,98.41,LOC28
+STAFF278,Aarav Patel,Cleaning Staff,92.61,LOC28
+STAFF279,Kunal Singh,Cleaning Staff,69.12,LOC28
+STAFF280,Ishaan Ghosh,Guard,61.92,LOC28
+STAFF281,Nikhil Verma,Cashier,73.04,LOC29
+STAFF282,Reyansh Kapoor,Cashier,79.4,LOC29
+STAFF283,Rohan Verma,Chef,68.11,LOC29
+STAFF284,Rakesh Reddy,Chef,97.87,LOC29
+STAFF285,Sneha Malhotra,Chef,64.17,LOC29
+STAFF286,Reyansh Khan,Waiter,54.83,LOC29
+STAFF287,Aditya Desai,Waiter,93.91,LOC29
+STAFF288,Rakesh Nair,Cleaning Staff,68.26,LOC29
+STAFF289,Vihaan Sharma,Cleaning Staff,45.83,LOC29
+STAFF290,Saanvi Chopra,Guard,82.96,LOC29
+STAFF291,Vihaan Sharma,Cashier,91.49,LOC30
+STAFF292,Neha Kapoor,Cashier,58.55,LOC30
+STAFF293,Neha Khan,Chef,77.22,LOC30
+STAFF294,Simran Singh,Chef,63.41,LOC30
+STAFF295,Tara Kulkarni,Chef,99.1,LOC30
+STAFF296,Nikhil Iyer,Waiter,99.99,LOC30
+STAFF297,Krishna Singh,Waiter,44.46,LOC30
+STAFF298,Arjun Pillai,Cleaning Staff,54.91,LOC30
+STAFF299,Aditya Singh,Cleaning Staff,68.93,LOC30
+STAFF300,Vivaan Patel,Guard,59.95,LOC30
+STAFF301,Kiara Verma,Cashier,69.25,LOC31
+STAFF302,Reyansh Reddy,Cashier,65.67,LOC31
+STAFF303,Rakesh Kapoor,Chef,62.21,LOC31
+STAFF304,Kiara Malhotra,Chef,76.61,LOC31
+STAFF305,Rohan Nair,Chef,56.92,LOC31
+STAFF306,Diya Reddy,Waiter,52.87,LOC31
+STAFF307,Aman Chopra,Waiter,42.63,LOC31
+STAFF308,Aisha Malhotra,Cleaning Staff,91.55,LOC31
+STAFF309,Simran Bose,Cleaning Staff,86.31,LOC31
+STAFF310,Ishaan Desai,Guard,81.87,LOC31
+STAFF311,Aman Bose,Cashier,58.37,LOC32
+STAFF312,Kiara Kapoor,Cashier,82.96,LOC32
+STAFF313,Krishna Mehta,Chef,83.98,LOC32
+STAFF314,Saanvi Malhotra,Chef,61.86,LOC32
+STAFF315,Pooja Patel,Chef,91.82,LOC32
+STAFF316,Ira Patel,Waiter,64.4,LOC32
+STAFF317,Meera Mehta,Waiter,54.1,LOC32
+STAFF318,Neha Gupta,Cleaning Staff,45.94,LOC32
+STAFF319,Priya Malhotra,Cleaning Staff,74.05,LOC32
+STAFF320,Aman Joshi,Guard,52.44,LOC32
+STAFF321,Anaya Mehta,Cashier,45.22,LOC33
+STAFF322,Rohan Ghosh,Cashier,53.57,LOC33
+STAFF323,Riya Singh,Chef,61.37,LOC33
+STAFF324,Pooja Gupta,Chef,61.44,LOC33
+STAFF325,Aarav Singh,Chef,78.19,LOC33
+STAFF326,Anaya Kapoor,Waiter,61.24,LOC33
+STAFF327,Aditya Reddy,Waiter,79.42,LOC33
+STAFF328,Tara Nair,Cleaning Staff,77.16,LOC33
+STAFF329,Rahul Sharma,Cleaning Staff,49.37,LOC33
+STAFF330,Vivaan Bose,Guard,83.99,LOC33
+STAFF331,Aarav Singh,Cashier,63.54,LOC34
+STAFF332,Riya Joshi,Cashier,73.08,LOC34
+STAFF333,Rahul Chopra,Chef,85.07,LOC34
+STAFF334,Rohan Iyer,Chef,59.92,LOC34
+STAFF335,Kunal Nair,Chef,43.86,LOC34
+STAFF336,Tara Desai,Waiter,65.07,LOC34
+STAFF337,Rakesh Khan,Waiter,97.04,LOC34
+STAFF338,Anaya Khan,Cleaning Staff,47.94,LOC34
+STAFF339,Nikhil Sharma,Cleaning Staff,78.41,LOC34
+STAFF340,Vihaan Reddy,Guard,77.48,LOC34
+STAFF341,Krishna Khan,Cashier,85.57,LOC35
+STAFF342,Rohan Malhotra,Cashier,47.49,LOC35
+STAFF343,Navya Patel,Chef,73.31,LOC35
+STAFF344,Diya Gupta,Chef,46.98,LOC35
+STAFF345,Kunal Chopra,Chef,93.2,LOC35
+STAFF346,Aman Nair,Waiter,53.43,LOC35
+STAFF347,Arjun Pillai,Waiter,56.79,LOC35
+STAFF348,Simran Nair,Cleaning Staff,85.35,LOC35
+STAFF349,Vivaan Pillai,Cleaning Staff,55.64,LOC35
+STAFF350,Pooja Sharma,Guard,77.12,LOC35
+STAFF351,Tara Pillai,Cashier,54.46,LOC36
+STAFF352,Ishaan Khan,Cashier,84.49,LOC36
+STAFF353,Aman Verma,Chef,76.34,LOC36
+STAFF354,Riya Sharma,Chef,94.48,LOC36
+STAFF355,Aarav Pillai,Chef,88.42,LOC36
+STAFF356,Ishaan Pillai,Waiter,81.72,LOC36
+STAFF357,Ira Sharma,Waiter,58.26,LOC36
+STAFF358,Ishaan Kapoor,Cleaning Staff,91.9,LOC36
+STAFF359,Aisha Yadav,Cleaning Staff,81.38,LOC36
+STAFF360,Kiara Sharma,Guard,92.19,LOC36
+STAFF361,Ishaan Malhotra,Cashier,88.87,LOC37
+STAFF362,Riya Bose,Cashier,54.03,LOC37
+STAFF363,Anaya Yadav,Chef,70.16,LOC37
+STAFF364,Krishna Gupta,Chef,57.54,LOC37
+STAFF365,Meera Bose,Chef,55.52,LOC37
+STAFF366,Arjun Patel,Waiter,56.8,LOC37
+STAFF367,Saanvi Yadav,Waiter,75.02,LOC37
+STAFF368,Riya Joshi,Cleaning Staff,71.26,LOC37
+STAFF369,Diya Ghosh,Cleaning Staff,60.68,LOC37
+STAFF370,Navya Malhotra,Guard,71.65,LOC37
+STAFF371,Arjun Pillai,Cashier,93.01,LOC38
+STAFF372,Simran Khan,Cashier,77.14,LOC38
+STAFF373,Vivaan Joshi,Chef,71.36,LOC38
+STAFF374,Pooja Iyer,Chef,81.19,LOC38
+STAFF375,Reyansh Iyer,Chef,57.9,LOC38
+STAFF376,Aarav Malhotra,Waiter,87.98,LOC38
+STAFF377,Sneha Patel,Waiter,45.32,LOC38
+STAFF378,Navya Gupta,Cleaning Staff,59.77,LOC38
+STAFF379,Aisha Yadav,Cleaning Staff,56.56,LOC38
+STAFF380,Vihaan Chopra,Guard,51.24,LOC38
+STAFF381,Aarav Gupta,Cashier,57.6,LOC39
+STAFF382,Kabir Mehta,Cashier,52.4,LOC39
+STAFF383,Pooja Singh,Chef,69.65,LOC39
+STAFF384,Sneha Kapoor,Chef,79.27,LOC39
+STAFF385,Navya Chopra,Chef,48.15,LOC39
+STAFF386,Sneha Kulkarni,Waiter,57.16,LOC39
+STAFF387,Tara Sharma,Waiter,53.2,LOC39
+STAFF388,Aarav Ghosh,Cleaning Staff,53.08,LOC39
+STAFF389,Aisha Nair,Cleaning Staff,86.62,LOC39
+STAFF390,Aarav Iyer,Guard,45.85,LOC39
+STAFF391,Anaya Mehta,Cashier,83.56,LOC40
+STAFF392,Aditya Malhotra,Cashier,95.35,LOC40
+STAFF393,Arjun Gupta,Chef,93.31,LOC40
+STAFF394,Kunal Desai,Chef,59.37,LOC40
+STAFF395,Aditya Sharma,Chef,99.29,LOC40
+STAFF396,Aman Joshi,Waiter,85.21,LOC40
+STAFF397,Saanvi Yadav,Waiter,78.8,LOC40
+STAFF398,Diya Gupta,Cleaning Staff,59.65,LOC40
+STAFF399,Ishaan Verma,Cleaning Staff,97.29,LOC40
+STAFF400,Vihaan Bose,Guard,64.36,LOC40

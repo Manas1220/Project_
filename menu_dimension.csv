@@ -1,0 +1,31 @@
+item_id,Item_Name,category,sub_category,price,cost,profit_margin
+ITEM1,Margherita Pizza,Italian,Veg,391,259,33.76
+ITEM2,Chicken Pepperoni Pizza,Italian,Non-Veg,325,132,59.38
+ITEM3,Chicken Alfredo Pasta,Italian,Non-Veg,273,137,49.82
+ITEM4,Bolognese Arrabiata Pasta,Italian,Non-Veg,647,390,39.72
+ITEM5,Garlic Bread,Italian,Veg,394,245,37.82
+ITEM6,Veg Lasagna,Italian,Veg,399,198,50.38
+ITEM7,Chicken Pesto Pasta,Italian,Non-Veg,493,325,34.08
+ITEM8,Chicken Bruschetta,Italian,Non-Veg,375,195,48.0
+ITEM9,Chicken & Mushroom Risotto,Italian,Non-Veg,200,135,32.5
+ITEM10,Chicken Tomato Soup,Italian,Non-Veg,527,312,40.8
+ITEM11,Chicken Hakka Noodles,Chinese,Non-Veg,369,226,38.75
+ITEM12,Veg Manchurian,Chinese,Veg,404,156,61.39
+ITEM13,Chilli Paneer,Chinese,Veg,275,96,65.09
+ITEM14,Chicken Fried Rice,Chinese,Non-Veg,468,219,53.21
+ITEM15,Chicken Spring Rolls,Chinese,Non-Veg,445,241,45.84
+ITEM16,Schezwan Chicken Noodles,Chinese,Non-Veg,590,403,31.69
+ITEM17,Veg Dumplings,Chinese,Veg,275,99,64.0
+ITEM18,Chicken Sweet Corn Soup,Chinese,Non-Veg,253,141,44.27
+ITEM19,Chilli Garlic Chicken Rice,Chinese,Non-Veg,612,293,52.12
+ITEM20,Kung Pao Chicken,Chinese,Non-Veg,389,159,59.13
+ITEM21,Paneer Butter Masala,Indian,Veg,482,335,30.5
+ITEM22,Dal Makhani,Indian,Veg,525,196,62.67
+ITEM23,Butter Naan,Indian,Veg,250,131,47.6
+ITEM24,Veg Biryani,Indian,Veg,291,163,43.99
+ITEM25,Chicken Biryani,Indian,Non-Veg,519,214,58.77
+ITEM26,Tandoori Roti,Indian,Veg,415,198,52.29
+ITEM27,Chole Bhature,Indian,Veg,347,179,48.41
+ITEM28,Masala Dosa,Indian,Veg,623,247,60.35
+ITEM29,Veg Thali,Indian,Veg,515,351,31.84
+ITEM30,Rajma Chawal,Indian,Veg,313,193,38.34
